@@ -1,0 +1,14 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+.idea/
+.codex/
+*.sln
+*.slnx
+*.user
+*.pfx
+*.key
+*.keystore
+Build/Windows/FileOpenOrder/*.log

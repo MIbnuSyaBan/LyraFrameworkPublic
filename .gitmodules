@@ -1,0 +1,39 @@
+[submodule "Plugins/CommonGame"]
+	path = Plugins/CommonGame
+	url = https://github.com/MIbnuSyaBan/CommonGame.git
+[submodule "Plugins/CommonLoadingScreen"]
+	path = Plugins/CommonLoadingScreen
+	url = https://github.com/MIbnuSyaBan/CommonLoadingScreen.git
+[submodule "Plugins/CommonUser"]
+	path = Plugins/CommonUser
+	url = https://github.com/MIbnuSyaBan/CommonUser.git
+[submodule "Plugins/GameplayMessageRouter"]
+	path = Plugins/GameplayMessageRouter
+	url = https://github.com/MIbnuSyaBan/GameplayMessageRouter.git
+[submodule "Plugins/GameSettings"]
+	path = Plugins/GameSettings
+	url = https://github.com/MIbnuSyaBan/GameSettings.git
+[submodule "Plugins/ModalCamera"]
+	path = Plugins/ModalCamera
+	url = https://github.com/MIbnuSyaBan/ModalCamera.git
+[submodule "Plugins/ModularGameplayAbilities"]
+	path = Plugins/ModularGameplayAbilities
+	url = https://github.com/MIbnuSyaBan/ModularGameplayAbilities.git
+[submodule "Plugins/ModularGameplayActors"]
+	path = Plugins/ModularGameplayActors
+	url = https://github.com/MIbnuSyaBan/ModularGameplayActors.git
+[submodule "Plugins/ModularGameplayData"]
+	path = Plugins/ModularGameplayData
+	url = https://github.com/MIbnuSyaBan/ModularGameplayData.git
+[submodule "Plugins/ModularGameplayExperiences"]
+	path = Plugins/ModularGameplayExperiences
+	url = https://github.com/MIbnuSyaBan/ModularGameplayExperiences.git
+[submodule "Plugins/ModularGameplayUI"]
+	path = Plugins/ModularGameplayUI
+	url = https://github.com/MIbnuSyaBan/ModularGameplayUI.git
+[submodule "Plugins/ModularSettings"]
+	path = Plugins/ModularSettings
+	url = https://github.com/MIbnuSyaBan/ModularSettings.git
+[submodule "Plugins/UIExtension"]
+	path = Plugins/UIExtension
+	url = https://github.com/MIbnuSyaBan/UIExtension.git

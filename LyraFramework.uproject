@@ -1,0 +1,52 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.9",
+	"Category": "Samples",
+	"Description": "",
+	"Modules": [
+		{
+			"Name": "LyraFramework",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "LyraFrameworkEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "ModularGameplayAbilities",
+			"Enabled": true
+		},
+		{
+			"Name": "ModularGameplayExperiences",
+			"Enabled": true
+		},
+		{
+			"Name": "ModularGameplayUI",
+			"Enabled": true
+		},
+		{
+			"Name": "ModalCamera",
+			"Enabled": true
+		},
+		{
+			"Name": "ModularGameplayData",
+			"Enabled": true
+		},
+		{
+			"Name": "AIAssistant",
+			"Enabled": false
+		},
+		{
+			"Name": "MCPClientToolset",
+			"Enabled": true
+		}
+	],
+	"TargetPlatforms": [
+		"Windows"
+	],
+	"EpicSampleNameHash": "1673045636"
+}
